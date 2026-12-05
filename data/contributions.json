@@ -1,7 +1,7 @@
 {
   "user": "mrtolg",
-  "total": 247,
-  "heading_total": 247,
+  "total": 250,
+  "heading_total": 250,
   "days": [
     {
       "date": "2025-11-30",
@@ -1850,6 +1850,11 @@
     },
     {
       "date": "2026-12-04",
+      "count": 3,
+      "level": 1
+    },
+    {
+      "date": "2026-12-05",
       "count": 0,
       "level": 0
     }
@@ -2330,10 +2335,10 @@
       "2026-12-02",
       "2026-12-03",
       "2026-12-04",
-      null
+      "2026-12-05"
     ]
   ],
-  "current_streak": 56,
-  "longest_streak": 56,
+  "current_streak": 57,
+  "longest_streak": 57,
   "credit": "by mert olgun"
 }
