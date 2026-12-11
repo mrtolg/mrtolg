@@ -1,7 +1,7 @@
 {
   "user": "mrtolg",
-  "total": 261,
-  "heading_total": 261,
+  "total": 265,
+  "heading_total": 265,
   "days": [
     {
       "date": "2025-12-07",
@@ -1850,8 +1850,8 @@
     },
     {
       "date": "2026-12-11",
-      "count": 4,
-      "level": 1
+      "count": 8,
+      "level": 2
     }
   ],
   "weeks": [
