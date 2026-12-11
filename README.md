@@ -13,13 +13,23 @@
 
 ### Mert Olgun
 
-Second-year **BSc Computer Science with Artificial Intelligence** student at the **University of York**.
+Second-year **BSc Computer Science with Artificial Intelligence** student at the **University of York**. I build local-first desktop software with Rust and TypeScript.
+
+### Featured project: [Qutra Labs](https://github.com/mrtolg/qutra-labs)
+
+A local-first Windows desktop app for authorised security reviews. It keeps the scope, targets, tool runs, evidence, findings and report of an investigation in one place.
+
+- **Scope first:** a run against a public target is refused until the authorisation scope is acknowledged.
+- **Assistant with approval:** it runs on local or cloud models, and every tool call needs a yes.
+- **Tested:** over 2,600 automated tests (Vitest, Playwright and Rust), run in CI.
+
+Built with Tauri 2, Rust, React and TypeScript.
 
 ### Stack
 
-C, C#, TypeScript, Rust, JavaScript, HTML, CSS, Python, Java, PowerShell, and Git.
-
-The desktop workbench is TypeScript and Rust, with JavaScript, HTML, and CSS on the interface. Java is a separate repository. Python regenerates the contribution graph on this page.
+- **Languages:** TypeScript, JavaScript, Rust, Python, Java, C, C#, PowerShell
+- **Interface and desktop:** React, Tauri, HTML, CSS
+- **Tooling:** Git, GitHub Actions, Vitest, Playwright
 
 <div align="center">
 
