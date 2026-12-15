@@ -1,7 +1,7 @@
 {
   "user": "mrtolg",
-  "total": 278,
-  "heading_total": 278,
+  "total": 279,
+  "heading_total": 279,
   "days": [
     {
       "date": "2025-12-14",
@@ -1825,6 +1825,16 @@
     },
     {
       "date": "2026-12-13",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-14",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-15",
       "count": 0,
       "level": 0
     }
@@ -2300,15 +2310,15 @@
     ],
     [
       "2026-12-13",
-      null,
-      null,
+      "2026-12-14",
+      "2026-12-15",
       null,
       null,
       null,
       null
     ]
   ],
-  "current_streak": 65,
-  "longest_streak": 65,
+  "current_streak": 0,
+  "longest_streak": 66,
   "credit": "by mert olgun"
 }
