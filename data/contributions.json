@@ -1,7 +1,7 @@
 {
   "user": "mrtolg",
-  "total": 520,
-  "heading_total": 520,
+  "total": 601,
+  "heading_total": 601,
   "days": [
     {
       "date": "2025-12-21",
@@ -1466,7 +1466,7 @@
     {
       "date": "2026-10-09",
       "count": 19,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-10-10",
@@ -1731,7 +1731,7 @@
     {
       "date": "2026-12-01",
       "count": 59,
-      "level": 4
+      "level": 3
     },
     {
       "date": "2026-12-02",
@@ -1756,12 +1756,12 @@
     {
       "date": "2026-12-06",
       "count": 21,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-12-07",
       "count": 17,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-12-08",
@@ -1786,7 +1786,7 @@
     {
       "date": "2026-12-12",
       "count": 12,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-12-13",
@@ -1836,11 +1836,16 @@
     {
       "date": "2026-12-22",
       "count": 43,
-      "level": 4
+      "level": 3
     },
     {
       "date": "2026-12-23",
-      "count": 6,
+      "count": 85,
+      "level": 4
+    },
+    {
+      "date": "2026-12-24",
+      "count": 2,
       "level": 1
     }
   ],
@@ -2318,12 +2323,12 @@
       "2026-12-21",
       "2026-12-22",
       "2026-12-23",
-      null,
+      "2026-12-24",
       null,
       null
     ]
   ],
-  "current_streak": 9,
+  "current_streak": 10,
   "longest_streak": 66,
   "credit": "by mert olgun"
 }
